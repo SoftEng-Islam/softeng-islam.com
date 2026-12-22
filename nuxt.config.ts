@@ -106,8 +106,14 @@ export default defineNuxtConfig({
 			{
 				path: "~/components",
 				pattern: "**/*.{vue,ts,tsx,js,jsx,mts,mjs}",
-				// shadcn-nuxt registers ui/ itself; prose/ has its own entry below
-				ignore: ["ui/**", "prose/**"],
+				pathPrefix: false,
+				// shadcn-nuxt registers ui/ itself; prose/ and app/ have their own entries below
+				ignore: ["ui/**", "prose/**", "app/**"],
+			},
+			// app/ components keep the App prefix (<AppBreadcrumb>)
+			{
+				path: "~/components/app",
+				prefix: "App",
 			},
 			// Override MDC prose components (e.g. ProseImg.vue)
 			{
