@@ -1,0 +1,391 @@
+{
+	"nav": {
+		"home": "Accueil",
+		"about": "À propos",
+		"skills": "Compétences",
+		"projects": "Projets",
+		"blog": "Blog",
+		"resume": "CV",
+		"support": "Me soutenir",
+		"contact": "Contact"
+	},
+	"hero": {
+		"greeting": "Bonjour, je suis",
+		"role": "Développeur web & designer UI/UX",
+		"cta": "Me contacter"
+	},
+	"header": {
+		"viewResume": "Voir le CV",
+		"login": "Se connecter",
+		"logout": "Se déconnecter",
+		"colorTheme": "Thème de couleur",
+		"language": "Langue",
+		"navigation": "Navigation principale",
+		"openMenu": "Ouvrir le menu",
+		"closeMenu": "Fermer le menu"
+	},
+	"themes": {
+		"default": "Par défaut",
+		"depthfold": "Néon",
+		"ocean": "Océan",
+		"forest": "Forêt",
+		"sunset": "Coucher de soleil",
+		"violet": "Violet"
+	},
+	"blog": {
+		"eyebrow": "Blog",
+		"title": "Articles et tutoriels",
+		"description": "Notes sur le développement web, le design produit et les outils qui accompagnent mon travail.",
+		"empty": "Aucun article pour le moment.",
+		"emptyCategory": "Aucun article dans cette catégorie.",
+		"all": "Tout",
+		"viewCategories": "Voir toutes les catégories",
+		"categories": "Catégories",
+		"latest": "Derniers articles",
+		"articlesCount": "{count} articles",
+		"updatedOn": "Mis à jour le {date}",
+		"readArticle": "Lire l'article",
+		"recentlyPublished": "Publié récemment",
+		"minRead": "{n} min de lecture",
+		"pagination": "Pagination du blog",
+		"prevPage": "Page précédente",
+		"nextPage": "Page suivante",
+		"pageLabel": "Page {page}",
+		"pageInfo": "Page {page} sur {total} · {count} articles"
+	},
+	"projects": {
+		"inventory": "PROJETS · {count}",
+		"description": "Un catalogue sélectionné de projets logiciels et de produits numériques. Découvrez les réalisations, recherchez les technologies et revenez voir les prochaines nouveautés.",
+		"browse": "Parcourir le catalogue",
+		"all": "Tout afficher",
+		"projectsOnly": "Projets",
+		"digital": "Produits numériques",
+		"comingSoon": "Les téléchargements et ressources numériques seront ajoutés ici plus tard.",
+		"catalog": "Catalogue de projets",
+		"searchLabel": "Rechercher des projets",
+		"searchPlaceholder": "Rechercher des projets, technologies, outils...",
+		"clearSearch": "Effacer la recherche",
+		"viewOptions": "Affichage du catalogue",
+		"gridView": "Vue en cartes",
+		"listView": "Vue en liste",
+		"resultCount": "{count} résultats",
+		"projectType": "Projet",
+		"statusInProgress": "En cours",
+		"statusConcept": "Concept fictif",
+		"scopeSmall": "Petit périmètre",
+		"scopeMedium": "Périmètre moyen",
+		"previewLabel": "Aperçu du design responsive",
+		"previewNotice": "Concept UI fictif à titre illustratif. Les données et commandes sont visuelles, pas fonctionnelles.",
+		"previewAccessibleLabel": "Concept d’interface visuelle pour {name}",
+		"technologies": "Technologies utilisées",
+		"viewProject": "Voir le projet",
+		"visitSite": "Visiter le site",
+		"noDigitalProducts": "Aucun produit numérique n'est encore proposé. Revenez plus tard.",
+		"noSearchResults": "Aucun projet ne correspond à votre recherche. Essayez un autre mot-clé."
+	},
+	"contact": {
+		"seoTitle": "Parlons de votre projet",
+		"eyebrow": "PARLONS DE VOTRE PROJET",
+		"title": "Donnons vie à votre prochaine idée.",
+		"description": "D'un site web ciblé à une interface produit complète, expliquez-moi ce que vous préparez et je vous aiderai à trouver la suite la plus adaptée.",
+		"optionsTitle": "Coordonnées et prochaines étapes",
+		"emailTitle": "Commençons par un message",
+		"emailDescription": "Parlez-moi de ce que vous souhaitez créer, de vos besoins ou des questions encore ouvertes.",
+		"emailCta": "M'envoyer un e-mail",
+		"channelsTitle": "Vous préférez un autre canal ?",
+		"channelsDescription": "Choisissez le moyen de contact qui vous convient.",
+		"channels": {
+			"whatsapp": "WhatsApp",
+			"linkedin": "LinkedIn",
+			"github": "GitHub"
+		},
+		"brief": {
+			"title": "Un premier message utile",
+			"description": "Pas besoin d'un brief parfait. Si possible, indiquez-moi :",
+			"idea": "Ce que vous aimeriez créer",
+			"audience": "À qui cela s'adresse et ce que le projet doit accomplir",
+			"details": "Des exemples, une échéance ou des contraintes"
+		},
+		"process": {
+			"title": "La suite des échanges",
+			"stepOneTitle": "Je prends connaissance de votre message",
+			"stepOneDescription": "J'examine vos objectifs et les références partagées.",
+			"stepTwoTitle": "Nous précisons le périmètre",
+			"stepTwoDescription": "Nous échangeons sur les besoins et ce qui est réaliste.",
+			"stepThreeTitle": "Nous définissons la prochaine étape",
+			"stepThreeDescription": "Si le projet correspond, nous décidons ensemble de la suite."
+		},
+		"closingNote": "Votre idée est encore en cours de réflexion ? C'est aussi un bon point de départ."
+	},
+	"resume": {
+		"seoTitle": "CV",
+		"eyebrow": "PROFIL · EXPÉRIENCE · PROJETS",
+		"title": "CV et parcours",
+		"description": "Un aperçu clair de mon expérience, de projets sélectionnés et de mes compétences clés. Choisissez un thème, puis imprimez ou téléchargez une version modifiable.",
+		"documentLabel": "Curriculum vitæ",
+		"appearance": "Thème de l'aperçu et des exports",
+		"light": "Clair",
+		"dark": "Sombre",
+		"themeHint": "Le thème choisi s'applique à l'impression, au PDF et au DOCX.",
+		"printPdf": "Imprimer / Enregistrer en PDF",
+		"downloadDocx": "Télécharger le DOCX",
+		"downloadTxt": "Télécharger le TXT",
+		"preparingDocx": "Préparation du DOCX...",
+		"exportError": "Impossible de créer le fichier DOCX. Veuillez réessayer.",
+		"photoAlt": "Portrait d'Islam Ahmed",
+		"sections": {
+			"summary": "Profil professionnel",
+			"experience": "Expérience",
+			"projects": "Projets sélectionnés",
+			"skills": "Compétences clés",
+			"languages": "Langues",
+			"links": "Liens professionnels",
+			"education": "Formation",
+			"certifications": "Certifications"
+		},
+		"skillGroups": {
+			"frontend": "Frontend",
+			"backend": "Backend et données",
+			"design": "Design et qualité",
+			"systems": "Systèmes et outils"
+		},
+		"visitProject": "Voir le projet",
+		"technologies": "Technologies"
+	},
+	"support": {
+		"eyebrow": "POUR QUE LE TRAVAIL CONTINUE",
+		"homeTitle": "Soutenir mon travail",
+		"title": "Aidez-moi à continuer à créer et partager",
+		"description": "Si mon travail, mes projets open source ou mes ressources vous ont aidé, votre soutien m'aide à continuer à créer, à maintenir des outils gratuits et à partager mes apprentissages. Toute contribution est facultative et appréciée.",
+		"notActive": "Pas encore activé",
+		"setupHint": "Cette option sera disponible une fois son lien de paiement sécurisé configuré.",
+		"secureRedirect": "Continuez sur la page de paiement sécurisée.",
+		"continue": "Continuer vers le paiement",
+		"privacyNote": "Les paiements sont gérés par le service lié. Ce site ne demande ni ne stocke votre numéro de carte ou mot de passe bancaire.",
+		"methods": {
+			"instapay": {
+				"title": "Soutenir avec InstaPay",
+				"description": "Envoyez une contribution facultative via un lien de paiement InstaPay."
+			},
+			"card": {
+				"title": "Soutenir avec une carte CIB",
+				"description": "Utilisez un lien de paiement hébergé et sécurisé acceptant votre carte de débit CIB."
+			},
+			"buyMeACoffee": {
+				"title": "Buy Me a Coffee",
+				"description": "Offrez-moi un café via ma page créateur."
+			},
+			"koFi": {
+				"title": "Ko-fi",
+				"description": "Envoyez un don ponctuel ou choisissez un abonnement récurrent."
+			},
+			"githubSponsors": {
+				"title": "GitHub Sponsors",
+				"description": "Soutenez directement mes projets open source sur GitHub."
+			},
+			"patreon": {
+				"title": "Patreon",
+				"description": "Rejoignez mon espace membre pour un soutien et des nouvelles réguliers."
+			}
+		}
+	},
+	"skills": {
+		"subtitle": "Les outils et technologies que j'utilise au quotidien — et ce que j'explore actuellement.",
+		"learning": "En cours d'exploration"
+	},
+	"home": {
+		"whoami": {
+			"title": "Qui suis-je ?",
+			"intro": "Je suis Islam — développeur web et designer UI/UX freelance. Je transforme les idées en sites rapides, épurés et accessibles avec Vue et Nuxt."
+		},
+		"resume": {
+			"title": "CV & Résumé",
+			"description": "Un aperçu de mon expérience, de mes projets et des outils que j'utilise.",
+			"viewResume": "Voir le CV complet",
+			"viewProjects": "Voir les projets"
+		},
+		"why": {
+			"title": "Pourquoi moi ?",
+			"items": [
+				{
+					"icon": "lucide:layers",
+					"title": "Stack moderne et propre",
+					"description": "Vue 3, Nuxt & TypeScript — des bases de code maintenables et évolutives, conçues pour durer."
+				},
+				{
+					"icon": "lucide:pen-tool",
+					"title": "UI/UX pensée design",
+					"description": "Des interfaces d'abord conçues dans Figma, puis développées au pixel près. Chaque détail est intentionnel."
+				},
+				{
+					"icon": "lucide:zap",
+					"title": "Livraison rapide et fiable",
+					"description": "Des délais fixes, des points hebdomadaires et des révisions structurées — vous savez toujours où en est votre projet."
+				}
+			]
+		},
+		"services": {
+			"title": "Services",
+			"subtitle": "Ce que je peux faire pour vous — du premier croquis à la production."
+		},
+		"skills": {
+			"title": "Compétences & technologies",
+			"subtitle": "Les outils et technologies que j'utilise au quotidien."
+		},
+		"work": {
+			"title": "Travaillons ensemble",
+			"description": "Un projet en tête ? J'aimerais en savoir plus — construisons quelque chose de grand.",
+			"cta": "Démarrer un projet"
+		},
+		"about": {
+			"title": "À propos de moi",
+			"bio": "J'ai commencé à développer pour le web parce que j'aimais créer des choses que les gens utilisent vraiment. Aujourd'hui, j'aide les startups et les petites entreprises à livrer des produits beaux et performants — des landing pages aux plateformes complètes.",
+			"timelineTitle": "Parcours"
+		},
+		"overview": {
+			"title": "Aperçu rapide",
+			"stats": [
+				{
+					"value": "3+",
+					"label": "Années d'expérience"
+				},
+				{
+					"value": "15+",
+					"label": "Projets livrés"
+				},
+				{
+					"value": "8+",
+					"label": "Clients satisfaits"
+				},
+				{
+					"value": "20+",
+					"label": "Technologies"
+				}
+			]
+		},
+		"recent": {
+			"title": "Travaux récents",
+			"subtitle": "Quelques projets dont je suis fier.",
+			"viewAll": "Voir tous les projets"
+		},
+		"faq": {
+			"title": "FAQ",
+			"subtitle": "Les réponses rapides aux questions que les clients posent avant de vous embaucher.",
+			"items": [
+				{
+					"q": "Combien de temps dure un projet ?",
+					"a": "La plupart des projets prennent de 2 à 6 semaines selon le périmètre. Après notre premier échange, je vous envoie un planning clair avec des jalons."
+				},
+				{
+					"q": "Combien de révisions sont incluses ?",
+					"a": "Chaque projet inclut deux cycles de révision structurés. Les petits ajustements en dehors sont généralement rapides — je ne crois pas aux allers-retours interminables."
+				},
+				{
+					"q": "Comment se passe le paiement ?",
+					"a": "50 % à l'avance pour réserver votre place dans mon planning, et 50 % à la livraison. Pour les projets longs, le paiement peut être étalé par jalons."
+				},
+				{
+					"q": "Quels outils et quelle stack utilisez-vous ?",
+					"a": "Vue 3, Nuxt, TypeScript et Tailwind côté front ; Node.js et des API modernes côté back. Le design se fait dans Figma et tout est versionné avec Git."
+				},
+				{
+					"q": "Proposez-vous un support après le lancement ?",
+					"a": "Oui. Chaque projet bénéficie d'une période de correction de bugs de 30 jours, et je propose des forfaits de maintenance pour les mises à jour et petites améliorations."
+				}
+			]
+		},
+		"email": {
+			"title": "Envoyez-moi un e-mail",
+			"description": "Un projet, une question ou une idée ? Écrivez-moi directement, je serai ravi d'échanger avec vous."
+		}
+	},
+	"about": {
+		"seo": {
+			"title": "À propos",
+			"description": "Développeur logiciel, 8+ ans. Vue/Nuxt, scripts shell, NixOS. Basé au Caire, freelance mondial."
+		},
+		"header": {
+			"eyebrow": "À propos",
+			"h1": "Islam Ahmed",
+			"tagline": "Je crée des logiciels, automatise des processus et documente tout."
+		},
+		"facts": {
+			"title": "En bref",
+			"locationLabel": "Lieu",
+			"location": "Grand Caire, Égypte",
+			"experienceLabel": "Expérience",
+			"experience": "8+ ans",
+			"focusLabel": "Spécialité",
+			"focus": "Vue / Nuxt / NixOS",
+			"languagesLabel": "Langues",
+			"languages": "Arabe (natif) · Anglais (courant)",
+			"availabilityLabel": "Disponibilité",
+			"availability": "Disponible pour de nouveaux projets"
+		},
+		"story": {
+			"heading": "Comment j'en suis arrivé là",
+			"p1": "J'ai commencé avec Linux parce que je voulais comprendre la machine, pas simplement l'utiliser. Cette curiosité s'est transformée en scripts shell, puis en projets web, et finalement en une pratique freelance qui couvre aujourd'hui le travail client, les outils open-source et le contenu. Huit ans plus tard, le travail est toujours guidé par la même question : quelle est la façon la plus propre de résoudre ce problème ?",
+			"p2": "La majeure partie de mon temps se situe à l'intersection de Vue/Nuxt et de l'automatisation des systèmes. Côté web, je construis des sites et des plateformes rapides et accessibles — généralement pour des startups ou des développeurs indépendants qui veulent quelque chose de durable après la livraison. Hors du navigateur, je gère une configuration NixOS entièrement reproductible et j'écris dessus, car la meilleure documentation vient de ceux qui sont encore assez proches du problème pour se souvenir de ce qui les avait déconcertés."
+		},
+		"timeline": {
+			"heading": "Jalons",
+			"items": [
+				{
+					"year": "2026",
+					"title": "Création de ce portfolio et d'OpenQuery",
+					"detail": "Conçu dans Figma, développé avec Nuxt 4, Tailwind CSS et shadcn-vue. OpenQuery est devenu ma principale plateforme de publication."
+				},
+				{
+					"year": "2024",
+					"title": "Publication de nixxin",
+					"detail": "Une configuration NixOS basée sur Flake qui rend un bureau Hyprland complet reproductible en une seule commande."
+				},
+				{
+					"year": "2017",
+					"title": "Passage au freelance à temps plein",
+					"detail": "J'ai quitté le salariat pour travailler de manière indépendante sur des projets web. Vue 2 à l'époque."
+				}
+			]
+		},
+		"principles": {
+			"heading": "Comment je pense le travail",
+			"items": [
+				"Comprendre le problème avant d'écrire du code. La plupart des bugs sont des exigences mal comprises.",
+				"La maintenabilité est une fonctionnalité. Du code que seul son auteur peut lire est un passif.",
+				"Livrer petit, livrer souvent. Une chose qui fonctionne devant un vrai utilisateur vaut mieux qu'une chose parfaite dans une branche.",
+				"La communication fait partie du travail. Des progrès silencieux ne sont pas des progrès du point de vue du client.",
+				"La reproductibilité est importante. Si je ne peux pas configurer mon environnement from scratch en une commande, quelque chose ne va pas."
+			]
+		},
+		"now": {
+			"heading": "Sur quoi je me concentre en ce moment",
+			"items": [
+				"Nuxt 4 et les nouvelles API Content v3 — ce site en est le banc d'essai.",
+				"Les patterns de modules NixOS et la composition de Flakes — documentés dans nixxin.",
+				"Écrire davantage : des articles plus courts et plus techniques sur OpenQuery."
+			]
+		},
+		"cta": {
+			"text": "Vous avez un projet ou souhaitez discuter de ce que vous construisez ?",
+			"link": "Parlons-en"
+		}
+	},
+	"footer": {
+		"tagline": "Développeur web freelance & designer UI/UX.",
+		"socialLinks": "Me suivre",
+		"quickLinks": "Liens rapides",
+		"ctaTitle": "Un projet en tête ?",
+		"ctaButton": "Discutons",
+		"rights": "Tous droits réservés."
+	},
+	"skillsPage": {
+		"seo": {
+			"title": "Compétences",
+			"description": "Vue 3, Nuxt, TypeScript, NixOS, scripts shell et plus encore. Plus de huit ans d'expérience en développement web et systèmes."
+		}
+	},
+	"nuxtSiteConfig": {
+		"name": "Islam Ahmed",
+		"description": "Développeur web et designer UI/UX freelance. Je crée des sites rapides et épurés avec Vue et Nuxt."
+	}
+}

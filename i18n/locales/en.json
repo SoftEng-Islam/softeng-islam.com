@@ -1,0 +1,431 @@
+{
+	"nav": {
+		"home": "Home",
+		"about": "About",
+		"skills": "Skills",
+		"projects": "Projects",
+		"blog": "Blog",
+		"resume": "Resume",
+		"support": "Support me",
+		"contact": "Contact"
+	},
+	"hero": {
+		"greeting": "Hello, I'm",
+		"role": "Web developer & UI/UX designer",
+		"cta": "Get in touch"
+	},
+	"header": {
+		"viewResume": "View resume",
+		"login": "Log in",
+		"logout": "Log out",
+		"colorTheme": "Color theme",
+		"language": "Language",
+		"navigation": "Main navigation",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu"
+	},
+	"themes": {
+		"default": "Default",
+		"depthfold": "DepthFold",
+		"ocean": "Ocean",
+		"forest": "Forest",
+		"sunset": "Sunset",
+		"violet": "Violet"
+	},
+	"blog": {
+		"eyebrow": "Blog",
+		"title": "Articles & tutorials",
+		"description": "Notes on web development, product design, and the tools behind my work.",
+		"empty": "No posts yet.",
+		"emptyCategory": "No posts found in this category.",
+		"all": "All",
+		"viewCategories": "View all categories",
+		"categories": "Categories",
+		"latest": "Latest articles",
+		"articlesCount": "{count} articles",
+		"updatedOn": "Updated {date}",
+		"readArticle": "Read article",
+		"recentlyPublished": "Recently published",
+		"minRead": "{n} min read",
+		"pagination": "Blog pagination",
+		"prevPage": "Previous page",
+		"nextPage": "Next page",
+		"pageLabel": "Page {page}",
+		"pageInfo": "Page {page} of {total} · {count} articles"
+	},
+	"projects": {
+		"inventory": "PROJECTS · {count}",
+		"description": "A curated catalog of software projects and digital products. Explore the work, search the tools, and check back as new releases are added.",
+		"browse": "Browse catalog",
+		"all": "All listings",
+		"projectsOnly": "Projects",
+		"digital": "Digital products",
+		"comingSoon": "Digital downloads and resources will be added here later.",
+		"catalog": "Project catalog",
+		"searchLabel": "Search projects",
+		"searchPlaceholder": "Search projects, technologies, tools...",
+		"clearSearch": "Clear search",
+		"viewOptions": "Catalog view",
+		"gridView": "Card view",
+		"listView": "List view",
+		"resultCount": "{count} results",
+		"projectType": "Project",
+		"statusInProgress": "In progress",
+		"statusConcept": "Fictional concept",
+		"scopeSmall": "Small scope",
+		"scopeMedium": "Medium scope",
+		"previewLabel": "Responsive design preview",
+		"previewNotice": "Fictional UI concept for visualization only. Screen data and controls are illustrative, not functional.",
+		"previewAccessibleLabel": "Visual interface concept for {name}",
+		"technologies": "Technologies used",
+		"viewProject": "View project",
+		"visitSite": "Visit website",
+		"noDigitalProducts": "No digital products are listed yet. Check back later.",
+		"noSearchResults": "No projects match your search. Try another keyword."
+	},
+	"contact": {
+		"seoTitle": "Let's talk about your project",
+		"eyebrow": "LET'S TALK ABOUT YOUR PROJECT",
+		"title": "Let's make a good idea happen.",
+		"description": "From a focused website to a complete product interface, share what you're working on and I'll help you find a thoughtful next step.",
+		"optionsTitle": "Contact details and what to expect",
+		"emailTitle": "Start with a note",
+		"emailDescription": "Tell me what you're building, what you need, or what you're still figuring out.",
+		"emailCta": "Write me an email",
+		"channelsTitle": "Reach me another way",
+		"channelsDescription": "Choose the channel that feels easiest.",
+		"channels": {
+			"whatsapp": "WhatsApp",
+			"linkedin": "LinkedIn",
+			"github": "GitHub"
+		},
+		"brief": {
+			"title": "A helpful first message",
+			"description": "No polished brief needed. If you can, tell me:",
+			"idea": "What you'd like to build",
+			"audience": "Who it's for and what it should do",
+			"details": "Any examples, timeline, or constraints"
+		},
+		"process": {
+			"title": "What happens next",
+			"stepOneTitle": "I read your note",
+			"stepOneDescription": "I'll review your goals and any references you share.",
+			"stepTwoTitle": "We clarify the scope",
+			"stepTwoDescription": "We'll talk through requirements and what's realistic.",
+			"stepThreeTitle": "We plan the next step",
+			"stepThreeDescription": "If it feels like a good fit, we'll decide how to move forward."
+		},
+		"closingNote": "Still shaping the idea? That's a perfectly good place to start."
+	},
+	"resume": {
+		"seoTitle": "CV & Resume",
+		"eyebrow": "PROFILE · EXPERIENCE · SELECTED WORK",
+		"title": "CV & Resume",
+		"description": "A clear overview of my experience, selected work, and core skills. Choose a theme, then print or download an editable copy.",
+		"documentLabel": "Curriculum vitae",
+		"appearance": "Preview and export theme",
+		"light": "Light",
+		"dark": "Dark",
+		"themeHint": "The selected theme is used for print/PDF and DOCX exports.",
+		"printPdf": "Print / Save PDF",
+		"downloadDocx": "Download DOCX",
+		"downloadTxt": "Download TXT",
+		"preparingDocx": "Preparing DOCX...",
+		"exportError": "Could not create the DOCX file. Please try again.",
+		"photoAlt": "Portrait of Islam Ahmed",
+		"sections": {
+			"summary": "Professional profile",
+			"experience": "Experience",
+			"projects": "Selected projects",
+			"skills": "Core skills",
+			"languages": "Languages",
+			"links": "Professional links",
+			"education": "Education",
+			"certifications": "Certifications"
+		},
+		"skillGroups": {
+			"frontend": "Frontend",
+			"backend": "Backend & data",
+			"design": "Design & quality",
+			"systems": "Systems & tools"
+		},
+		"visitProject": "View project",
+		"technologies": "Technologies"
+	},
+	"support": {
+		"eyebrow": "KEEP THE WORK GOING",
+		"homeTitle": "Support my work",
+		"title": "Help me keep building and sharing",
+		"description": "If my work, open-source projects, or resources have helped you, your support helps me keep creating, maintain free tools, and share what I learn. Every contribution is completely optional and appreciated.",
+		"notActive": "Not active yet",
+		"setupHint": "This payment option will be available once its secure payment link is configured.",
+		"secureRedirect": "Continue through the secure payment page.",
+		"continue": "Continue to payment",
+		"privacyNote": "Payments are handled by the linked payment service. This website never asks for or stores your card number or banking password.",
+		"methods": {
+			"instapay": {
+				"title": "Support with InstaPay",
+				"description": "Send a voluntary contribution through an InstaPay payment link."
+			},
+			"card": {
+				"title": "Support with a CIB debit card",
+				"description": "Use a secure hosted checkout link that accepts your CIB debit card."
+			},
+			"buyMeACoffee": {
+				"title": "Buy Me a Coffee",
+				"description": "Leave a one-time coffee tip through my creator page."
+			},
+			"koFi": {
+				"title": "Ko-fi",
+				"description": "Send a one-time tip or choose a recurring membership."
+			},
+			"githubSponsors": {
+				"title": "GitHub Sponsors",
+				"description": "Sponsor my open-source work directly on GitHub."
+			},
+			"patreon": {
+				"title": "Patreon",
+				"description": "Join my membership for ongoing support and updates."
+			}
+		}
+	},
+	"skills": {
+		"subtitle": "The tools and technologies I use every day — and what I'm currently exploring.",
+		"learning": "Now exploring"
+	},
+	"home": {
+		"whoami": {
+			"title": "Who am I?",
+			"intro": "I'm Islam — a freelance web developer and UI/UX designer. I turn ideas into fast, clean, accessible websites with Vue and Nuxt."
+		},
+		"resume": {
+			"title": "CV & Resume",
+			"description": "A snapshot of my experience, projects and the tools I work with.",
+			"viewResume": "View full CV",
+			"viewProjects": "View projects"
+		},
+		"why": {
+			"title": "Why me",
+			"items": [
+				{
+					"icon": "lucide:layers",
+					"title": "Clean, modern stack",
+					"description": "Vue 3, Nuxt & TypeScript — maintainable, scalable codebases built to last, not quick hacks."
+				},
+				{
+					"icon": "lucide:pen-tool",
+					"title": "Design-driven UI/UX",
+					"description": "Interfaces crafted in Figma first, then engineered pixel-perfect. Every detail intentional."
+				},
+				{
+					"icon": "lucide:zap",
+					"title": "Fast, reliable delivery",
+					"description": "Fixed timelines, weekly progress updates and structured revisions — you always know where things stand."
+				}
+			]
+		},
+		"services": {
+			"title": "Services",
+			"subtitle": "What I can do for you — from first sketch to production."
+		},
+		"skills": {
+			"title": "Skills & technologies",
+			"subtitle": "The tools and technologies I use every day."
+		},
+		"work": {
+			"title": "Let's work together",
+			"description": "Have a project in mind? I'd love to hear about it — let's build something great.",
+			"cta": "Start a project"
+		},
+		"about": {
+			"title": "About me",
+			"bio": "I started building for the web because I loved making things people actually use. Today I help startups and small businesses ship beautiful, performant products — from landing pages to full platforms.",
+			"timelineTitle": "Journey"
+		},
+		"overview": {
+			"title": "Fast overview",
+			"stats": [
+				{
+					"value": "3+",
+					"label": "Years of experience"
+				},
+				{
+					"value": "15+",
+					"label": "Projects shipped"
+				},
+				{
+					"value": "8+",
+					"label": "Happy clients"
+				},
+				{
+					"value": "20+",
+					"label": "Technologies"
+				}
+			]
+		},
+		"recent": {
+			"title": "Recent work",
+			"subtitle": "A few projects I'm proud of.",
+			"viewAll": "View all projects"
+		},
+		"faq": {
+			"title": "FAQ",
+			"subtitle": "Quick answers to what clients usually ask before hiring.",
+			"items": [
+				{
+					"q": "How long does a project take?",
+					"a": "Most projects take 2–6 weeks depending on scope. After our first call I'll send a clear timeline with milestones, so you always know what's happening and when."
+				},
+				{
+					"q": "How many revisions are included?",
+					"a": "Every project includes two structured revision rounds. Small tweaks outside those are usually quick — I don't believe in endless back-and-forth."
+				},
+				{
+					"q": "How does payment work?",
+					"a": "50% upfront to secure your spot in my schedule, and 50% on delivery. For longer projects we can split it into milestone-based payments."
+				},
+				{
+					"q": "What tools and stack do you use?",
+					"a": "Vue 3, Nuxt, TypeScript and Tailwind on the frontend; Node.js and modern APIs on the backend. Design happens in Figma, and everything lives in Git."
+				},
+				{
+					"q": "Do you offer support after launch?",
+					"a": "Yes. Every project comes with a 30-day bug-fix window, and I offer ongoing maintenance plans for updates, monitoring and small improvements."
+				}
+			]
+		},
+		"email": {
+			"title": "Send me an email",
+			"description": "Have a project, a question, or an idea? Write to me directly — I'd be glad to hear from you."
+		}
+	},
+	"about": {
+		"seo": {
+			"title": "About",
+			"description": "Software developer, 8+ years. Vue/Nuxt, shell scripting, NixOS. Based in Cairo, freelancing worldwide."
+		},
+		"header": {
+			"eyebrow": "About",
+			"h1": "Islam Ahmed",
+			"tagline": "I build software, automate things, and document the process."
+		},
+		"facts": {
+			"title": "Quick facts",
+			"locationLabel": "Location",
+			"location": "Greater Cairo, Egypt",
+			"experienceLabel": "Experience",
+			"experience": "8+ years",
+			"focusLabel": "Focus",
+			"focus": "Vue / Nuxt / NixOS",
+			"languagesLabel": "Languages",
+			"languages": "Arabic (native) · English (fluent)",
+			"availabilityLabel": "Availability",
+			"availability": "Available for new projects"
+		},
+		"story": {
+			"heading": "How I got here",
+			"p1": "I started on Linux because I wanted to understand the machine rather than just use it. That curiosity turned into shell scripts, then into web projects, and eventually into a freelance practice that now spans client work, open-source tooling, and content. Eight years in, the work is still driven by the same question: what is the cleanest way to solve this?",
+			"p2": "Most of my day sits at the intersection of Vue/Nuxt and system automation. On the web side I build fast, accessible sites and platforms — usually for startups or independent developers who want something that holds up after handover. Outside the browser I run a fully reproducible NixOS setup and write about it, because I think the best documentation comes from people still close enough to the problem to remember what confused them."
+		},
+		"timeline": {
+			"heading": "Milestones",
+			"items": [
+				{
+					"year": "2026",
+					"title": "Built this portfolio and OpenQuery",
+					"detail": "Designed in Figma, built with Nuxt 4, Tailwind CSS, and shadcn-vue. OpenQuery became my main publishing platform."
+				},
+				{
+					"year": "2024",
+					"title": "Published nixxin",
+					"detail": "A flake-based NixOS configuration that makes a full Hyprland desktop reproducible from a single command."
+				},
+				{
+					"year": "2017",
+					"title": "Started freelancing full-time",
+					"detail": "Left employment to work independently on web projects. Vue 2 at the time."
+				}
+			]
+		},
+		"principles": {
+			"heading": "How I think about work",
+			"items": [
+				"Understand the problem before writing code. Most bugs are misunderstood requirements.",
+				"Maintainability is a feature. Code only the original author can read is a liability.",
+				"Ship small, ship often. A working thing in front of a real user beats a perfect thing in a branch.",
+				"Communication is part of the job. Silent progress is not progress from the client's side.",
+				"Reproducibility matters. If I cannot set up my own environment from scratch in one command, something is wrong."
+			]
+		},
+		"now": {
+			"heading": "What I am focused on right now",
+			"items": [
+				"Nuxt 4 and the new Content v3 APIs — this site is the testbed.",
+				"NixOS module patterns and flake composition — documented in nixxin.",
+				"Writing more: shorter, more technical posts on OpenQuery."
+			]
+		},
+		"cta": {
+			"text": "Have a project or want to talk about something you are building?",
+			"link": "Let's talk"
+		}
+	},
+	"footer": {
+		"tagline": "Freelance web developer & UI/UX designer.",
+		"socialLinks": "Follow me",
+		"quickLinks": "Quick links",
+		"ctaTitle": "Have a project in mind?",
+		"ctaButton": "Let's talk",
+		"rights": "All rights reserved."
+	},
+	"nuxtSiteConfig": {
+		"name": "Islam Ahmed",
+		"description": "Freelance web developer and UI/UX designer. I build fast, clean websites with Vue and Nuxt."
+	},
+	"skillsPage": {
+		"seo": {
+			"title": "Skills",
+			"description": "Vue 3, Nuxt, TypeScript, NixOS, shell scripting and more. 8+ years of real-world experience across frontend, backend, DevOps and systems."
+		},
+		"header": {
+			"eyebrow": "Skills",
+			"h1": "What I can actually do",
+			"tagline": "Real tools, real experience — no frameworks listed just for the CV."
+		},
+		"filter": {
+			"all": "All",
+			"frontend": "Frontend",
+			"data": "Data & APIs",
+			"design": "Design",
+			"tools": "Tools",
+			"backend": "Backend",
+			"devops": "DevOps",
+			"testing": "Testing",
+			"ai": "AI & Integrations"
+		},
+		"levels": {
+			"expert": "Expert",
+			"advanced": "Advanced",
+			"proficient": "Proficient",
+			"learning": "Learning"
+		},
+		"core": {
+			"heading": "Core stack"
+		},
+		"learning": {
+			"heading": "Currently exploring"
+		},
+		"tools": {
+			"heading": "Tools I use every day"
+		},
+		"usage": {
+			"heading": "Where these skills show up",
+			"description": "Every category connects to real shipped work.",
+			"linkLabel": "See projects"
+		},
+		"cta": {
+			"text": "Need this stack on your project?",
+			"link": "Get in touch"
+		}
+	}
+}

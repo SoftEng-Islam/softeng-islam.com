@@ -1,0 +1,15 @@
+title:
+  en: Data and APIs
+  ar: البيانات وواجهات البرمجة
+order: 2
+items:
+  - { name: SQLite, icon: "simple-icons:sqlite", level: 90 }
+  - { name: PostgreSQL, icon: "simple-icons:postgresql", level: 80 }
+  - { name: Drizzle ORM, icon: "simple-icons:drizzle", level: 85 }
+  - { name: MongoDB, icon: "simple-icons:mongodb", level: 75 }
+  - { name: Redis, icon: "simple-icons:redis", level: 70 }
+  - { name: Firebase, icon: "simple-icons:firebase", level: 70 }
+  - { name: REST APIs, icon: "material-symbols:api", level: 92 }
+  - { name: GraphQL, icon: "simple-icons:graphql", level: 60, learning: true }
+  - { name: tRPC, icon: "simple-icons:trpc", level: 65 }
+  - { name: Postman, icon: "simple-icons:postman", level: 85 }

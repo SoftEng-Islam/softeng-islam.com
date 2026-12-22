@@ -1,0 +1,108 @@
+{
+	"workbench.colorCustomizations": {
+		"activityBar.background": "#4D4D0F",
+		"titleBar.activeBackground": "#6C6C15",
+		"titleBar.activeForeground": "#FBFBEA",
+		"titleBar.inactiveBackground": "#4D4D0F",
+		"titleBar.inactiveForeground": "#FBFBEA",
+		"statusBar.background": "#4D4D0F",
+		"statusBar.foreground": "#FBFBEA",
+		"statusBar.debuggingBackground": "#4D4D0F",
+		"statusBar.debuggingForeground": "#FBFBEA",
+		"statusBar.noFolderBackground": "#4D4D0F",
+		"statusBar.noFolderForeground": "#FBFBEA",
+	},
+	"prettier.enable": true,
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit",
+	},
+	"eslint.rules.customizations": [
+		{
+			"rule": "style/*",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "@stylistic/*",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "format/*",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-indent",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-spacing",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-spaces",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-order",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-dangle",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-newline",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-quotes",
+			"severity": "off",
+			"fixable": true,
+		},
+		{
+			"rule": "*-semi",
+			"severity": "off",
+			"fixable": true,
+		},
+	],
+	"nixEnvSelector.suggestion": false,
+	"yaml.disableSchemaDetection": [
+		"**/.github/workflows/*.yml",
+		"**/.github/workflows/*.yaml",
+		"**/.gitea/workflows/*.yml",
+		"**/.gitea/workflows/*.yaml",
+		"**/.forgejo/workflows/*.yml",
+		"**/.forgejo/workflows/*.yaml",
+	],
+	"editor.formatOnSaveMode": "file",
+	"editor.formatOnType": true,
+	"js/ts.format.enabled": true,
+	"[typescript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode",
+	},
+	"[nix]": {
+		"editor.defaultFormatter": "brettm12345.nixfmt-vscode",
+	},
+	"[vue]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode",
+	},
+	"cSpell.words": ["devenv", "dotenv", "gnumake", "nuxt", "pkgs"],
+	"files.associations": {
+		"*.css": "tailwindcss",
+	},
+	"editor.quickSuggestions": {
+		"strings": "on",
+	},
+	"tailwindCSS.classAttributes": ["class", "ui"],
+	"tailwindCSS.classFunctions": ["defineAppConfig"],
+}
