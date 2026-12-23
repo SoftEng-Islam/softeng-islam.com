@@ -312,11 +312,6 @@
 			"title": "À propos",
 			"description": "Développeur logiciel, 8+ ans. Vue/Nuxt, scripts shell, NixOS. Basé au Caire, freelance mondial."
 		},
-		"header": {
-			"eyebrow": "À propos",
-			"h1": "Islam Ahmed",
-			"tagline": "Je crée des logiciels, automatise des processus et documente tout."
-		},
 		"facts": {
 			"title": "En bref",
 			"locationLabel": "Lieu",
@@ -330,25 +325,43 @@
 			"availabilityLabel": "Disponibilité",
 			"availability": "Disponible pour de nouveaux projets"
 		},
+		"header": {
+			"eyebrow": "~/about"
+		},
+		"terminal": {
+			"statusPrompt": "git status -sb",
+			"statusBranch": "## main...origin/main",
+			"logPrompt": "git log -1 --format=\"%s\"",
+			"commitSubject": "toujours en train de livrer, toujours en train de documenter"
+		},
+		"sidebar": {
+			"prompt": "git config --list"
+		},
 		"story": {
+			"file": "README.md",
 			"heading": "Comment j'en suis arrivé là",
 			"p1": "J'ai commencé avec Linux parce que je voulais comprendre la machine, pas simplement l'utiliser. Cette curiosité s'est transformée en scripts shell, puis en projets web, et finalement en une pratique freelance qui couvre aujourd'hui le travail client, les outils open-source et le contenu. Huit ans plus tard, le travail est toujours guidé par la même question : quelle est la façon la plus propre de résoudre ce problème ?",
 			"p2": "La majeure partie de mon temps se situe à l'intersection de Vue/Nuxt et de l'automatisation des systèmes. Côté web, je construis des sites et des plateformes rapides et accessibles — généralement pour des startups ou des développeurs indépendants qui veulent quelque chose de durable après la livraison. Hors du navigateur, je gère une configuration NixOS entièrement reproductible et j'écris dessus, car la meilleure documentation vient de ceux qui sont encore assez proches du problème pour se souvenir de ce qui les avait déconcertés."
 		},
 		"timeline": {
+			"file": "git log --oneline",
 			"heading": "Jalons",
+			"authorLabel": "Auteur",
 			"items": [
 				{
+					"hash": "9f2ac41",
 					"year": "2026",
 					"title": "Création de ce portfolio et d'OpenQuery",
 					"detail": "Conçu dans Figma, développé avec Nuxt 4, Tailwind CSS et shadcn-vue. OpenQuery est devenu ma principale plateforme de publication."
 				},
 				{
+					"hash": "4be7d20",
 					"year": "2024",
 					"title": "Publication de nixxin",
 					"detail": "Une configuration NixOS basée sur Flake qui rend un bureau Hyprland complet reproductible en une seule commande."
 				},
 				{
+					"hash": "c81f0aa",
 					"year": "2017",
 					"title": "Passage au freelance à temps plein",
 					"detail": "J'ai quitté le salariat pour travailler de manière indépendante sur des projets web. Vue 2 à l'époque."
@@ -356,6 +369,7 @@
 			]
 		},
 		"principles": {
+			"file": "CONTRIBUTING.md",
 			"heading": "Comment je pense le travail",
 			"items": [
 				"Comprendre le problème avant d'écrire du code. La plupart des bugs sont des exigences mal comprises.",
@@ -366,16 +380,85 @@
 			]
 		},
 		"now": {
+			"file": "git status",
 			"heading": "Sur quoi je me concentre en ce moment",
+			"prompt": "git status",
+			"branch": "Sur la branche main",
+			"tracking": "Votre branche est à jour avec 'origin/main'.",
+			"hint": "(utilisez \"git add .\" pour mettre à jour ce qui sera validé)",
+			"statuses": {
+				"modified": "modifié:",
+				"added": "nouveau fichier:"
+			},
 			"items": [
-				"Nuxt 4 et les nouvelles API Content v3 — ce site en est le banc d'essai.",
-				"Les patterns de modules NixOS et la composition de Flakes — documentés dans nixxin.",
-				"Écrire davantage : des articles plus courts et plus techniques sur OpenQuery."
+				{
+					"file": "pages/about.vue",
+					"status": "modified"
+				},
+				{
+					"file": "nixxin/flake.nix",
+					"status": "modified"
+				},
+				{
+					"file": "content/posts/*.md",
+					"status": "added"
+				}
 			]
 		},
 		"cta": {
+			"command": "git switch -c let's-collaborate",
 			"text": "Vous avez un projet ou souhaitez discuter de ce que vous construisez ?",
-			"link": "Parlons-en"
+			"link": "Ouvrir une Pull Request"
+		},
+		"cards": {
+			"eyebrow": "Carte de joueur",
+			"hero": {
+				"context": "J'ai commencé à casser Linux en 2017. Aujourd'hui, je construis des sites Vue/Nuxt rapides, j'automatise tout mon OS avec Nix, et j'écris sur le processus.",
+				"nowLabel": "En ce moment :",
+				"now": "je livre ce portfolio, j'améliore nixxin et je publie sur OpenQuery."
+			},
+			"map": {
+				"title": "Vous êtes ici (environ)",
+				"loading": "Le Caire, Égypte — localisation en cours…",
+				"distance": "Le Caire, Égypte — à environ {km} km de votre position actuelle, selon votre adresse IP.",
+				"error": "Le Caire, Égypte — le service de localisation n'a pas répondu, pas de distance aujourd'hui."
+			},
+			"vitals": {
+				"title": "Signes vitaux",
+				"genderLabel": "Genre",
+				"genderValue": "Homme",
+				"ageLabel": "Âge",
+				"ageValue": "classifié",
+				"statusLabel": "Statut",
+				"statusValue": "C'est compliqué (avec mes dotfiles)"
+			},
+			"name": {
+				"label": "Je m'appelle",
+				"button": "Cliquez pour qu'un robot prononce mon nom",
+				"unsupported": "La synthèse vocale n'est pas prise en charge par ce navigateur."
+			},
+			"nixxin": {
+				"title": "nixxin",
+				"body": "J'aime améliorer les préconfigs nixxin pour NixOS et écrire sur mon blog."
+			},
+			"height": {
+				"title": "Taille",
+				"body": "1m70. Je sais que je suis un elfe."
+			},
+			"famous": {
+				"title": "Titre de gloire",
+				"body": "Je suis l'auteur de plusieurs packages open-source populaires, dont nixxin — un outil pour des desktops NixOS reproductibles — et ce portfolio que vous lisez en ce moment."
+			},
+			"pc": {
+				"title": "État du PC",
+				"body": "J'ai passé ~12 h à regarder les ventilateurs de mon PC changer de couleur."
+			},
+			"interests": {
+				"title": "Quêtes annexes",
+				"cat": "Amoureux des chats",
+				"hp": "Fan de Harry Potter",
+				"purple": "Aficionado du violet"
+			}
 		}
 	},
 	"footer": {

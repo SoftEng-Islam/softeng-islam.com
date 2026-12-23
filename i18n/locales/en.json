@@ -312,11 +312,6 @@
 			"title": "About",
 			"description": "Software developer, 8+ years. Vue/Nuxt, shell scripting, NixOS. Based in Cairo, freelancing worldwide."
 		},
-		"header": {
-			"eyebrow": "About",
-			"h1": "Islam Ahmed",
-			"tagline": "I build software, automate things, and document the process."
-		},
 		"facts": {
 			"title": "Quick facts",
 			"locationLabel": "Location",
@@ -330,25 +325,43 @@
 			"availabilityLabel": "Availability",
 			"availability": "Available for new projects"
 		},
+		"header": {
+			"eyebrow": "~/about"
+		},
+		"terminal": {
+			"statusPrompt": "git status -sb",
+			"statusBranch": "## main...origin/main",
+			"logPrompt": "git log -1 --format=\"%s\"",
+			"commitSubject": "still shipping, still documenting"
+		},
+		"sidebar": {
+			"prompt": "git config --list"
+		},
 		"story": {
+			"file": "README.md",
 			"heading": "How I got here",
 			"p1": "I started on Linux because I wanted to understand the machine rather than just use it. That curiosity turned into shell scripts, then into web projects, and eventually into a freelance practice that now spans client work, open-source tooling, and content. Eight years in, the work is still driven by the same question: what is the cleanest way to solve this?",
 			"p2": "Most of my day sits at the intersection of Vue/Nuxt and system automation. On the web side I build fast, accessible sites and platforms — usually for startups or independent developers who want something that holds up after handover. Outside the browser I run a fully reproducible NixOS setup and write about it, because I think the best documentation comes from people still close enough to the problem to remember what confused them."
 		},
 		"timeline": {
+			"file": "git log --oneline",
 			"heading": "Milestones",
+			"authorLabel": "Author",
 			"items": [
 				{
+					"hash": "9f2ac41",
 					"year": "2026",
 					"title": "Built this portfolio and OpenQuery",
 					"detail": "Designed in Figma, built with Nuxt 4, Tailwind CSS, and shadcn-vue. OpenQuery became my main publishing platform."
 				},
 				{
+					"hash": "4be7d20",
 					"year": "2024",
 					"title": "Published nixxin",
 					"detail": "A flake-based NixOS configuration that makes a full Hyprland desktop reproducible from a single command."
 				},
 				{
+					"hash": "c81f0aa",
 					"year": "2017",
 					"title": "Started freelancing full-time",
 					"detail": "Left employment to work independently on web projects. Vue 2 at the time."
@@ -356,6 +369,7 @@
 			]
 		},
 		"principles": {
+			"file": "CONTRIBUTING.md",
 			"heading": "How I think about work",
 			"items": [
 				"Understand the problem before writing code. Most bugs are misunderstood requirements.",
@@ -366,16 +380,85 @@
 			]
 		},
 		"now": {
+			"file": "git status",
 			"heading": "What I am focused on right now",
+			"prompt": "git status",
+			"branch": "On branch main",
+			"tracking": "Your branch is up to date with 'origin/main'.",
+			"hint": "(use \"git add .\" to update what will be committed)",
+			"statuses": {
+				"modified": "modified:",
+				"added": "new file:"
+			},
 			"items": [
-				"Nuxt 4 and the new Content v3 APIs — this site is the testbed.",
-				"NixOS module patterns and flake composition — documented in nixxin.",
-				"Writing more: shorter, more technical posts on OpenQuery."
+				{
+					"file": "pages/about.vue",
+					"status": "modified"
+				},
+				{
+					"file": "nixxin/flake.nix",
+					"status": "modified"
+				},
+				{
+					"file": "content/posts/*.md",
+					"status": "added"
+				}
 			]
 		},
 		"cta": {
+			"command": "git switch -c let's-collaborate",
 			"text": "Have a project or want to talk about something you are building?",
-			"link": "Let's talk"
+			"link": "Open a pull request"
+		},
+		"cards": {
+			"eyebrow": "Player card",
+			"hero": {
+				"context": "I started breaking Linux in 2017. These days I build fast Vue/Nuxt sites, automate my whole OS with Nix, and write about the process.",
+				"nowLabel": "Doing now:",
+				"now": "shipping this portfolio, leveling up nixxin, and publishing on OpenQuery."
+			},
+			"map": {
+				"title": "You are here (roughly)",
+				"loading": "Cairo, Egypt — checking your location…",
+				"distance": "Cairo, Egypt — roughly {km} km away from your current location, according to your IP address.",
+				"error": "Cairo, Egypt — the location service didn't answer, so no distance today."
+			},
+			"vitals": {
+				"title": "Vitals",
+				"genderLabel": "Gender",
+				"genderValue": "Male",
+				"ageLabel": "Age",
+				"ageValue": "classified",
+				"statusLabel": "Status",
+				"statusValue": "It's complicated (with my dotfiles)"
+			},
+			"name": {
+				"label": "My name is",
+				"button": "Click to hear a robot say it",
+				"unsupported": "Speech synthesis isn't supported in this browser."
+			},
+			"nixxin": {
+				"title": "nixxin",
+				"body": "I enjoy improving my nixxin preconfigs for NixOS and writing stuff on my blog."
+			},
+			"height": {
+				"title": "Height",
+				"body": "170 cm tall. I know I'm elf."
+			},
+			"famous": {
+				"title": "Claim to fame",
+				"body": "I'm the author of several popular open-source packages, including nixxin — a tool for reproducible NixOS desktops — and this portfolio you're reading right now."
+			},
+			"pc": {
+				"title": "PC status",
+				"body": "I spent ~12h watching my PC fans change colors."
+			},
+			"interests": {
+				"title": "Side quests",
+				"cat": "Cat person",
+				"hp": "Harry Potter fan",
+				"purple": "Professional purple enjoyer"
+			}
 		}
 	},
 	"footer": {

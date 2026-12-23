@@ -7,15 +7,21 @@ const localePath = useLocalePath();
 	<div class="mt-16 border-t border-border/60 pt-10">
 		<RevealOnScroll>
 			<div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-				<p class="text-sm text-muted-foreground">
-					{{ t("about.cta.text") }}
-				</p>
+				<div>
+					<p class="font-mono text-xs text-muted-foreground" dir="ltr">
+						<span class="text-emerald-600 dark:text-emerald-400">$</span>
+						{{ t("about.cta.command") }}
+					</p>
+					<p class="mt-2 text-sm text-muted-foreground">
+						{{ t("about.cta.text") }}
+					</p>
+				</div>
 				<NuxtLink
 					:to="localePath('/contact')"
-					class="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+					class="home-button home-button--primary shrink-0"
 				>
+					<Icon name="lucide:git-pull-request" class="size-4" aria-hidden="true" />
 					{{ t("about.cta.link") }}
-					<Icon name="lucide:arrow-right" class="size-4 rtl:rotate-180" />
 				</NuxtLink>
 			</div>
 		</RevealOnScroll>
