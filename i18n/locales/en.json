@@ -187,7 +187,15 @@
 				"title": "Patreon",
 				"description": "Join my membership for ongoing support and updates."
 			}
-		}
+		},
+		"seoTitle": "Support my work",
+		"methodsTitle": "Ways to support",
+		"contactPrompt": "Questions about supporting my work?",
+		"getInTouch": "Get in touch",
+		"cryptoTitle": "Cryptocurrency",
+		"cryptoHint": "Send crypto directly to one of these wallets. Always double-check the network before sending.",
+		"copyAddress": "Copy {name} address",
+		"walletComingSoon": "Wallet address coming soon"
 	},
 	"skills": {
 		"subtitle": "The tools and technologies I use every day — and what I'm currently exploring.",

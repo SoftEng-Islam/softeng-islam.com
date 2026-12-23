@@ -187,7 +187,15 @@
 				"title": "Patreon",
 				"description": "Rejoignez mon espace membre pour un soutien et des nouvelles réguliers."
 			}
-		}
+		},
+		"seoTitle": "Soutenir mon travail",
+		"methodsTitle": "Moyens de soutien",
+		"contactPrompt": "Une question sur le soutien de mon travail ?",
+		"getInTouch": "Me contacter",
+		"cryptoTitle": "Cryptomonnaies",
+		"cryptoHint": "Envoyez des cryptomonnaies directement à l'un de ces portefeuilles. Vérifiez toujours le réseau avant l'envoi.",
+		"copyAddress": "Copier l'adresse {name}",
+		"walletComingSoon": "Adresse du portefeuille bientôt disponible"
 	},
 	"skills": {
 		"subtitle": "Les outils et technologies que j'utilise au quotidien — et ce que j'explore actuellement.",
