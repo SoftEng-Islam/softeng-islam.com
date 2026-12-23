@@ -326,16 +326,28 @@
 			"availability": "Available for new projects"
 		},
 		"header": {
-			"eyebrow": "~/about"
+			"eyebrow": "~/about",
+			"speaking": "Speaking…",
+			"cairoTime": "Cairo time"
 		},
 		"terminal": {
 			"statusPrompt": "git status -sb",
 			"statusBranch": "## main...origin/main",
 			"logPrompt": "git log -1 --format=\"%s\"",
-			"commitSubject": "still shipping, still documenting"
+			"commitSubject": "still shipping, still documenting",
+			"neofetchPrompt": "neofetch --short",
+			"osLabel": "OS",
+			"osValue": "NixOS (Hyprland)",
+			"stackLabel": "Stack",
+			"stackValue": "Vue 3 · Nuxt · TypeScript",
+			"editorLabel": "Focus",
+			"editorValue": "Design systems & automation"
 		},
 		"sidebar": {
-			"prompt": "git config --list"
+			"prompt": "git config --list",
+			"copyEmail": "Copy email",
+			"copied": "Copied",
+			"onThisPage": "On this page"
 		},
 		"story": {
 			"file": "README.md",
@@ -421,7 +433,9 @@
 				"title": "You are here (roughly)",
 				"loading": "Cairo, Egypt — checking your location…",
 				"distance": "Cairo, Egypt — roughly {km} km away from your current location, according to your IP address.",
-				"error": "Cairo, Egypt — the location service didn't answer, so no distance today."
+				"error": "Cairo, Egypt — the location service didn't answer, so no distance today.",
+				"viewMap": "Map",
+				"viewRadar": "Radar"
 			},
 			"vitals": {
 				"title": "Vitals",
@@ -439,7 +453,8 @@
 			},
 			"nixxin": {
 				"title": "nixxin",
-				"body": "I enjoy improving my nixxin preconfigs for NixOS and writing stuff on my blog."
+				"body": "I enjoy improving my nixxin preconfigs for NixOS and writing stuff on my blog.",
+				"viewProjects": "See projects"
 			},
 			"height": {
 				"title": "Height",
@@ -451,7 +466,10 @@
 			},
 			"pc": {
 				"title": "PC status",
-				"body": "I spent ~12h watching my PC fans change colors."
+				"body": "I spent ~12h watching my PC fans change colors.",
+				"fanSpeed": "Fan mode",
+				"chill": "Chill",
+				"turbo": "Turbo RGB"
 			},
 			"interests": {
 				"title": "Side quests",
@@ -467,7 +485,13 @@
 		"quickLinks": "Quick links",
 		"ctaTitle": "Have a project in mind?",
 		"ctaButton": "Let's talk",
-		"rights": "All rights reserved."
+		"rights": "All rights reserved.",
+		"backToTop": "Back to top",
+		"copyEmail": "Copy email",
+		"copied": "Copied!",
+		"highFive": "Send a cheer",
+		"themeLabel": "Theme",
+		"builtWith": "Crafted with Vue, Nuxt & curiosity"
 	},
 	"nuxtSiteConfig": {
 		"name": "Islam Ahmed",
@@ -479,9 +503,15 @@
 			"description": "Vue 3, Nuxt, TypeScript, NixOS, shell scripting and more. 8+ years of real-world experience across frontend, backend, DevOps and systems."
 		},
 		"header": {
-			"eyebrow": "Skills",
+			"eyebrow": "~/skills",
 			"h1": "What I can actually do",
-			"tagline": "Real tools, real experience — no frameworks listed just for the CV."
+			"tagline": "Real tools, real experience — no frameworks listed just for the CV.",
+			"totalLabel": "{count} skills",
+			"expertLabel": "{count} mastered",
+			"learningLabel": "{count} exploring",
+			"rollButton": "Roll a random skill",
+			"rerollButton": "Roll again",
+			"spotlightEyebrow": "Random spotlight"
 		},
 		"filter": {
 			"all": "All",
@@ -492,7 +522,12 @@
 			"backend": "Backend",
 			"devops": "DevOps",
 			"testing": "Testing",
-			"ai": "AI & Integrations"
+			"ai": "AI & Integrations",
+			"searchPlaceholder": "Filter skills by name or note...",
+			"clearSearch": "Clear search",
+			"sortDefault": "Category",
+			"sortLevel": "Highest XP",
+			"noResults": "No skills match your search. Try another keyword."
 		},
 		"levels": {
 			"expert": "Expert",
@@ -501,13 +536,31 @@
 			"learning": "Learning"
 		},
 		"core": {
-			"heading": "Core stack"
+			"heading": "Core stack",
+			"subtitle": "My daily drivers for shipping fast, accessible products."
 		},
 		"learning": {
-			"heading": "Currently exploring"
+			"heading": "Currently exploring",
+			"badge": "In the lab"
+		},
+		"builder": {
+			"eyebrow": "Interactive loadout",
+			"heading": "Build your project stack",
+			"hint": "Click any skill card below — or load a preset — to assemble a stack.",
+			"presets": {
+				"speedrun": "Nuxt Speedrun",
+				"saas": "Full-Stack SaaS",
+				"nix": "Nix & Terminal"
+			},
+			"empty": "No skills picked yet. Tap any card below or pick a preset!",
+			"scoreLabel": "Avg. proficiency",
+			"clear": "Clear",
+			"cta": "Discuss this stack"
 		},
 		"tools": {
-			"heading": "Tools I use every day"
+			"heading": "Tools I use every day",
+			"pause": "Pause marquee",
+			"play": "Play marquee"
 		},
 		"usage": {
 			"heading": "Where these skills show up",

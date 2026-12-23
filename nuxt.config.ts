@@ -1,5 +1,4 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-import tailwindcss from "@tailwindcss/vite";
 import { useNuxt } from "nuxt/kit";
 
 const umamiConfigured = Boolean(
@@ -169,9 +168,7 @@ export default defineNuxtConfig({
 				"vietnamese",
 			],
 		},
-		experimental: {
-			processCSSVariables: true,
-		},
+		processCSSVariables: true,
 		families: [
 			{ name: "DM Sans", provider: "google" },
 			{ name: "IBM Plex Sans Arabic", provider: "google" },
@@ -264,7 +261,6 @@ export default defineNuxtConfig({
 
 	// ─── Build ───────────────────────────────────────────────
 	vite: {
-		plugins: [tailwindcss()],
 		optimizeDeps: {
 			include: ["@unhead/schema-org/vue", "rehype-katex", "remark-math"],
 		},

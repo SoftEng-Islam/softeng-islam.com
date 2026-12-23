@@ -326,16 +326,28 @@
 			"availability": "Disponible pour de nouveaux projets"
 		},
 		"header": {
-			"eyebrow": "~/about"
+			"eyebrow": "~/about",
+			"speaking": "Lecture…",
+			"cairoTime": "Heure du Caire"
 		},
 		"terminal": {
 			"statusPrompt": "git status -sb",
 			"statusBranch": "## main...origin/main",
 			"logPrompt": "git log -1 --format=\"%s\"",
-			"commitSubject": "toujours en train de livrer, toujours en train de documenter"
+			"commitSubject": "toujours en train de livrer, toujours en train de documenter",
+			"neofetchPrompt": "neofetch --short",
+			"osLabel": "OS",
+			"osValue": "NixOS (Hyprland)",
+			"stackLabel": "Stack",
+			"stackValue": "Vue 3 · Nuxt · TypeScript",
+			"editorLabel": "Focus",
+			"editorValue": "Design systems & automatisation"
 		},
 		"sidebar": {
-			"prompt": "git config --list"
+			"prompt": "git config --list",
+			"copyEmail": "Copier l'e-mail",
+			"copied": "Copié",
+			"onThisPage": "Sur cette page"
 		},
 		"story": {
 			"file": "README.md",
@@ -421,7 +433,9 @@
 				"title": "Vous êtes ici (environ)",
 				"loading": "Le Caire, Égypte — localisation en cours…",
 				"distance": "Le Caire, Égypte — à environ {km} km de votre position actuelle, selon votre adresse IP.",
-				"error": "Le Caire, Égypte — le service de localisation n'a pas répondu, pas de distance aujourd'hui."
+				"error": "Le Caire, Égypte — le service de localisation n'a pas répondu, pas de distance aujourd'hui.",
+				"viewMap": "Carte",
+				"viewRadar": "Radar"
 			},
 			"vitals": {
 				"title": "Signes vitaux",
@@ -439,7 +453,8 @@
 			},
 			"nixxin": {
 				"title": "nixxin",
-				"body": "J'aime améliorer les préconfigs nixxin pour NixOS et écrire sur mon blog."
+				"body": "J'aime améliorer les préconfigs nixxin pour NixOS et écrire sur mon blog.",
+				"viewProjects": "Voir les projets"
 			},
 			"height": {
 				"title": "Taille",
@@ -451,7 +466,10 @@
 			},
 			"pc": {
 				"title": "État du PC",
-				"body": "J'ai passé ~12 h à regarder les ventilateurs de mon PC changer de couleur."
+				"body": "J'ai passé ~12 h à regarder les ventilateurs de mon PC changer de couleur.",
+				"fanSpeed": "Ventilateurs",
+				"chill": "Calme",
+				"turbo": "Turbo RGB"
 			},
 			"interests": {
 				"title": "Quêtes annexes",
@@ -467,12 +485,87 @@
 		"quickLinks": "Liens rapides",
 		"ctaTitle": "Un projet en tête ?",
 		"ctaButton": "Discutons",
-		"rights": "Tous droits réservés."
+		"rights": "Tous droits réservés.",
+		"backToTop": "Haut de page",
+		"copyEmail": "Copier l'e-mail",
+		"copied": "Copié !",
+		"highFive": "Envoyer un bravo",
+		"themeLabel": "Thème",
+		"builtWith": "Conçu avec Vue, Nuxt et curiosité"
 	},
 	"skillsPage": {
 		"seo": {
 			"title": "Compétences",
 			"description": "Vue 3, Nuxt, TypeScript, NixOS, scripts shell et plus encore. Plus de huit ans d'expérience en développement web et systèmes."
+		},
+		"header": {
+			"eyebrow": "~/skills",
+			"h1": "Ce que je sais vraiment faire",
+			"tagline": "De vrais outils, une vraie expérience — aucun framework ajouté juste pour le CV.",
+			"totalLabel": "{count} compétences",
+			"expertLabel": "{count} maîtrisées",
+			"learningLabel": "{count} en exploration",
+			"rollButton": "Compétence aléatoire",
+			"rerollButton": "Relancer",
+			"spotlightEyebrow": "Coup de projecteur"
+		},
+		"filter": {
+			"all": "Tout",
+			"frontend": "Frontend",
+			"data": "Données & API",
+			"design": "Design",
+			"tools": "Outils",
+			"backend": "Backend",
+			"devops": "DevOps",
+			"testing": "Tests & Qualité",
+			"ai": "IA & Intégrations",
+			"searchPlaceholder": "Filtrer par nom ou description...",
+			"clearSearch": "Effacer la recherche",
+			"sortDefault": "Par catégorie",
+			"sortLevel": "Plus haut niveau",
+			"noResults": "Aucune compétence ne correspond. Essayez un autre mot-clé."
+		},
+		"levels": {
+			"expert": "Expert",
+			"advanced": "Avancé",
+			"proficient": "Confirmé",
+			"learning": "En apprentissage"
+		},
+		"core": {
+			"heading": "Stack principale",
+			"subtitle": "Mes outils quotidiens pour livrer des produits rapides et accessibles."
+		},
+		"learning": {
+			"heading": "En cours d'exploration",
+			"badge": "Au labo"
+		},
+		"builder": {
+			"eyebrow": "Configurateur interactif",
+			"heading": "Composez votre stack projet",
+			"hint": "Cliquez sur n'importe quelle carte — ou chargez un preset — pour assembler votre stack.",
+			"presets": {
+				"speedrun": "Nuxt Speedrun",
+				"saas": "SaaS Full-Stack",
+				"nix": "Nix & Terminal"
+			},
+			"empty": "Aucune compétence sélectionnée. Cliquez sur une carte ou un preset !",
+			"scoreLabel": "Maîtrise moyenne",
+			"clear": "Vider",
+			"cta": "Discuter de cette stack"
+		},
+		"tools": {
+			"heading": "Outils utilisés chaque jour",
+			"pause": "Mettre en pause",
+			"play": "Reprendre"
+		},
+		"usage": {
+			"heading": "Où ces compétences s'appliquent",
+			"description": "Chaque catégorie correspond à des réalisations concrètes.",
+			"linkLabel": "Voir les projets"
+		},
+		"cta": {
+			"text": "Besoin de cette stack pour votre projet ?",
+			"link": "Me contacter"
 		}
 	},
 	"nuxtSiteConfig": {

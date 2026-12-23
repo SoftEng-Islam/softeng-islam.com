@@ -326,16 +326,28 @@
 			"availability": "متاح لمشاريع جديدة"
 		},
 		"header": {
-			"eyebrow": "~/about"
+			"eyebrow": "~/about",
+			"speaking": "جارٍ النطق…",
+			"cairoTime": "توقيت القاهرة"
 		},
 		"terminal": {
 			"statusPrompt": "git status -sb",
 			"statusBranch": "## main...origin/main",
 			"logPrompt": "git log -1 --format=\"%s\"",
-			"commitSubject": "ما زلت أُطلق الإصدارات وأوثّق التجربة"
+			"commitSubject": "ما زلت أُطلق الإصدارات وأوثّق التجربة",
+			"neofetchPrompt": "neofetch --short",
+			"osLabel": "النظام",
+			"osValue": "NixOS (Hyprland)",
+			"stackLabel": "التقنيات",
+			"stackValue": "Vue 3 · Nuxt · TypeScript",
+			"editorLabel": "التركيز",
+			"editorValue": "أنظمة التصميم والأتمتة"
 		},
 		"sidebar": {
-			"prompt": "git config --list"
+			"prompt": "git config --list",
+			"copyEmail": "نسخ البريد الإلكتروني",
+			"copied": "تم النسخ",
+			"onThisPage": "في هذه الصفحة"
 		},
 		"story": {
 			"file": "README.md",
@@ -421,7 +433,9 @@
 				"title": "أنت هنا (تقريبًا)",
 				"loading": "القاهرة، مصر — أتحقق من موقعك…",
 				"distance": "القاهرة، مصر — على بعد ~{km} كم تقريبًا من موقعك الحالي، حسب عنوان IP.",
-				"error": "القاهرة، مصر — خدمة الموقع لم تستجب، فلا مسافة اليوم."
+				"error": "القاهرة، مصر — خدمة الموقع لم تستجب، فلا مسافة اليوم.",
+				"viewMap": "الخريطة",
+				"viewRadar": "الرادار"
 			},
 			"vitals": {
 				"title": "البيانات الأساسية",
@@ -439,7 +453,8 @@
 			},
 			"nixxin": {
 				"title": "nixxin",
-				"body": "أستمتع بتحسين إعدادات nixxin الجاهزة لـ NixOS والكتابة على مدونتي."
+				"body": "أستمتع بتحسين إعدادات nixxin الجاهزة لـ NixOS والكتابة على مدونتي.",
+				"viewProjects": "تصفّح المشاريع"
 			},
 			"height": {
 				"title": "الطول",
@@ -451,7 +466,10 @@
 			},
 			"pc": {
 				"title": "حالة الجهاز",
-				"body": "قضيت ~12 ساعة أشاهد ألوان مراوح جهازي تتغير."
+				"body": "قضيت ~12 ساعة أشاهد ألوان مراوح جهازي تتغير.",
+				"fanSpeed": "وضع المراوح",
+				"chill": "هادئ",
+				"turbo": "تيربو RGB"
 			},
 			"interests": {
 				"title": "مهام جانبية",
@@ -467,7 +485,13 @@
 		"quickLinks": "روابط سريعة",
 		"ctaTitle": "لديك مشروع في بالك؟",
 		"ctaButton": "لنتحدث",
-		"rights": "جميع الحقوق محفوظة."
+		"rights": "جميع الحقوق محفوظة.",
+		"backToTop": "العودة للأعلى",
+		"copyEmail": "نسخ البريد",
+		"copied": "تم النسخ!",
+		"highFive": "أرسل تحية",
+		"themeLabel": "المظهر",
+		"builtWith": "صُنع باستخدام Vue وNuxt وشغف التفاصيل"
 	},
 	"nuxtSiteConfig": {
 		"name": "إسلام أحمد",
@@ -479,9 +503,15 @@
 			"description": "Vue 3 وNuxt وTypeScript وNixOS وسكريبتينج وأكثر. أكثر من 8 سنوات من الخبرة الفعلية عبر الواجهات الأمامية والخلفية والتشغيل والأنظمة."
 		},
 		"header": {
-			"eyebrow": "المهارات",
+			"eyebrow": "~/skills",
 			"h1": "ما أستطيع فعله فعلاً",
-			"tagline": "أدوات حقيقية وخبرة حقيقية — لا أُدرج إطارات عمل فقط لملء السيرة الذاتية."
+			"tagline": "أدوات حقيقية وخبرة حقيقية — لا أُدرج إطارات عمل فقط لملء السيرة الذاتية.",
+			"totalLabel": "{count} مهارة",
+			"expertLabel": "{count} إتقان",
+			"learningLabel": "{count} أستكشفها",
+			"rollButton": "اختر مهارة عشوائية",
+			"rerollButton": "جرّب مرة أخرى",
+			"spotlightEyebrow": "إضاءة عشوائية"
 		},
 		"filter": {
 			"all": "الكل",
@@ -492,7 +522,12 @@
 			"backend": "الواجهات الخلفية",
 			"devops": "التشغيل والسحابة",
 			"testing": "الاختبار والجودة",
-			"ai": "الذكاء الاصطناعي"
+			"ai": "الذكاء الاصطناعي",
+			"searchPlaceholder": "ابحث عن مهارة بالاسم أو الوصف...",
+			"clearSearch": "مسح البحث",
+			"sortDefault": "حسب الفئة",
+			"sortLevel": "الأعلى خبرة",
+			"noResults": "لا توجد مهارات تطابق بحثك. جرّب كلمة أخرى."
 		},
 		"levels": {
 			"expert": "خبير",
@@ -501,13 +536,31 @@
 			"learning": "أتعلم"
 		},
 		"core": {
-			"heading": "المكدّس الأساسي"
+			"heading": "المكدّس الأساسي",
+			"subtitle": "أدواتي اليومية لبناء منتجات سريعة وسهلة الوصول."
 		},
 		"learning": {
-			"heading": "أستكشف حاليًا"
+			"heading": "أستكشف حاليًا",
+			"badge": "قيد التجربة"
+		},
+		"builder": {
+			"eyebrow": "مختبر التجهيز",
+			"heading": "كوّن حزمة مشروعك",
+			"hint": "اضغط على أي بطاقة مهارة بالأسفل — أو اختر توليفة جاهزة — لتجميع حزمتك.",
+			"presets": {
+				"speedrun": "انطلاقة Nuxt",
+				"saas": "منصة SaaS متكاملة",
+				"nix": "بيئة Nix والطرفية"
+			},
+			"empty": "لم تختر مهارات بعد. اضغط على أي بطاقة أو جرّب توليفة جاهزة!",
+			"scoreLabel": "متوسط الإتقان",
+			"clear": "مسح",
+			"cta": "ناقش هذه الحزمة"
 		},
 		"tools": {
-			"heading": "أدوات استخدمها يوميًا"
+			"heading": "أدوات استخدمها يوميًا",
+			"pause": "إيقاف الشريط",
+			"play": "تشغيل الشريط"
 		},
 		"usage": {
 			"heading": "أين تظهر هذه المهارات",
